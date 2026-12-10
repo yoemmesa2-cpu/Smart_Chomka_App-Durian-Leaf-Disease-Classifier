@@ -1,8 +1,9 @@
 # DurianGuard
 
 DurianGuard is a machine learning project that classifies durian leaf images into five dataset classes. It includes a trained PyTorch model, a Streamlit demo, and a notebook for data preparation, training, and evaluation.
-![Python](https://img.shields.io/badge/Made%20with-Python-3776AB?logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Made%20with-Jupyter-F37626?logo=jupyter&logoColor=white)
+
+![Python](https://img.shields.io/badge/Made%20with-Python-3776AB?logo=python&logoColor=blue)
+![Jupyter](https://img.shields.io/badge/Made%20with-Jupyter-F37626?logo=jupyter&logoColor=orange)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 
