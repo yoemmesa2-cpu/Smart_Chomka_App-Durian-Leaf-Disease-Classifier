@@ -5,7 +5,8 @@ DurianGuard is a machine learning project that classifies durian leaf images int
 ![Python](https://img.shields.io/badge/Made%20with-Python-3776AB?logo=python&logoColor=blue)
 ![Jupyter](https://img.shields.io/badge/Made%20with-Jupyter-F37626?logo=jupyter&logoColor=orange)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=pink)
+![OpenCV](https://img.shields.io/badge/Made%20with-OpenCV-5C3EE8?logo=opencv&logoColor=yellow)
 
 ## Try the app
 
