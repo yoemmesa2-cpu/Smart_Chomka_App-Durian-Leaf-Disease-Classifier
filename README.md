@@ -1,4 +1,4 @@
-# DurianGuard
+# Smart-Chomka: AI Dectects Leaf Disease Classifier
 
 DurianGuard is a machine learning project that classifies durian leaf images into five dataset classes. It includes a trained PyTorch model, a Streamlit demo, and a notebook for data preparation, training, and evaluation.
 
