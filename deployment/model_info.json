@@ -1,0 +1,19 @@
+{
+  "project": "DurianGuard",
+  "task": "Durian leaf disease image classification",
+  "best_model_name": "efficientnet_b0",
+  "streamlit_model_path": "deployment\\best_model.pt",
+  "class_names": [
+    "ALGAL_LEAF_SPOT",
+    "ALLOCARIDARA_ATTACK",
+    "HEALTHY_LEAF",
+    "LEAF_BLIGHT",
+    "PHOMOPSIS_LEAF_SPOT"
+  ],
+  "selected_by": "highest validation macro F1 score in model comparison",
+  "source_checkpoint": "outputs\\efficientnet_b0\\best_model.pt",
+  "validation_f1_macro": 0.9694965554602712,
+  "test_f1_macro": 0.9536168828914079,
+  "checkpoint_mb": 15.593316078186035,
+  "avg_inference_ms": 35.672505696614586
+}

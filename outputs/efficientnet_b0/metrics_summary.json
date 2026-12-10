@@ -1,0 +1,19 @@
+{
+  "model_name": "efficientnet_b0",
+  "epochs_ran": 8,
+  "best_val_f1_macro": 0.9694965554602712,
+  "validation_accuracy": 0.9706546275395034,
+  "validation_precision_macro": 0.97265745348975,
+  "validation_recall_macro": 0.9677523650753631,
+  "validation_f1_macro": 0.9694965554602712,
+  "test_accuracy": 0.9561304836895388,
+  "test_precision_macro": 0.9544431800008724,
+  "test_recall_macro": 0.9531318712283721,
+  "test_f1_macro": 0.9536168828914079,
+  "total_params_million": 4.013953,
+  "trainable_params_million": 4.013953,
+  "checkpoint_mb": 15.593316078186035,
+  "avg_inference_ms": 35.672505696614586,
+  "train_seconds": 2498.41907453537,
+  "checkpoint_path": "outputs\\efficientnet_b0\\best_model.pt"
+}

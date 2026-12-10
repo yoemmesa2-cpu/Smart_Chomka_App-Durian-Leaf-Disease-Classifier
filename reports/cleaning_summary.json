@@ -1,0 +1,15 @@
+{
+  "total_files_scanned": 4437,
+  "valid_images": 4437,
+  "invalid_or_bad_layout": 0,
+  "exact_duplicate_rows": 1,
+  "label_conflict_duplicate_rows": 0,
+  "clean_images_used": 4436,
+  "classes": [
+    "ALGAL_LEAF_SPOT",
+    "ALLOCARIDARA_ATTACK",
+    "HEALTHY_LEAF",
+    "LEAF_BLIGHT",
+    "PHOMOPSIS_LEAF_SPOT"
+  ]
+}

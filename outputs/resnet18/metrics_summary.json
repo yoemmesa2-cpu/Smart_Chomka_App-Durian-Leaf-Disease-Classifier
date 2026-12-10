@@ -1,0 +1,19 @@
+{
+  "model_name": "resnet18",
+  "epochs_ran": 8,
+  "best_val_f1_macro": 0.955770662134708,
+  "validation_accuracy": 0.9571106094808126,
+  "validation_precision_macro": 0.9616947909961274,
+  "validation_recall_macro": 0.9533723271773402,
+  "validation_f1_macro": 0.955770662134708,
+  "test_accuracy": 0.9550056242969629,
+  "test_precision_macro": 0.956127452387386,
+  "test_recall_macro": 0.9524736943957912,
+  "test_f1_macro": 0.9537590732057998,
+  "total_params_million": 11.179077,
+  "trainable_params_million": 11.179077,
+  "checkpoint_mb": 42.71955394744873,
+  "avg_inference_ms": 25.17236073811849,
+  "train_seconds": 1757.02290391922,
+  "checkpoint_path": "outputs\\resnet18\\best_model.pt"
+}

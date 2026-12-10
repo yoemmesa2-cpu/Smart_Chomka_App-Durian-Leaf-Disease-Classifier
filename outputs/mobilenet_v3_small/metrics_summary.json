@@ -1,0 +1,19 @@
+{
+  "model_name": "mobilenet_v3_small",
+  "epochs_ran": 8,
+  "best_val_f1_macro": 0.9008201722423387,
+  "validation_accuracy": 0.9029345372460497,
+  "validation_precision_macro": 0.908972238075938,
+  "validation_recall_macro": 0.8985459448561187,
+  "validation_f1_macro": 0.9008201722423387,
+  "test_accuracy": 0.9032620922384702,
+  "test_precision_macro": 0.9087865194231945,
+  "test_recall_macro": 0.9002306884005465,
+  "test_f1_macro": 0.9021608088283435,
+  "total_params_million": 1.522981,
+  "trainable_params_million": 1.522981,
+  "checkpoint_mb": 5.935307502746582,
+  "avg_inference_ms": 13.04779052734375,
+  "train_seconds": 695.7186732292175,
+  "checkpoint_path": "outputs\\mobilenet_v3_small\\best_model.pt"
+}

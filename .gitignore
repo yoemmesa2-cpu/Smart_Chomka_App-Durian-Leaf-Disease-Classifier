@@ -1,0 +1,17 @@
+# Python environments and cache files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Downloaded training data can be very large and is available from Kaggle
+data/
+
+# Keep the selected deployment checkpoint, but omit experiment checkpoints
+outputs/**/*.pt
+
+# Local notebook and tool state
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

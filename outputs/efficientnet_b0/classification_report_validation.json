@@ -1,0 +1,45 @@
+{
+  "ALGAL_LEAF_SPOT": {
+    "precision": 1.0,
+    "recall": 0.9041095890410958,
+    "f1-score": 0.9496402877697842,
+    "support": 73.0
+  },
+  "ALLOCARIDARA_ATTACK": {
+    "precision": 0.9381443298969072,
+    "recall": 1.0,
+    "f1-score": 0.9680851063829787,
+    "support": 91.0
+  },
+  "HEALTHY_LEAF": {
+    "precision": 0.979381443298969,
+    "recall": 0.979381443298969,
+    "f1-score": 0.979381443298969,
+    "support": 97.0
+  },
+  "LEAF_BLIGHT": {
+    "precision": 0.96875,
+    "recall": 0.9893617021276596,
+    "f1-score": 0.9789473684210527,
+    "support": 94.0
+  },
+  "PHOMOPSIS_LEAF_SPOT": {
+    "precision": 0.9770114942528736,
+    "recall": 0.9659090909090909,
+    "f1-score": 0.9714285714285714,
+    "support": 88.0
+  },
+  "accuracy": 0.9706546275395034,
+  "macro avg": {
+    "precision": 0.97265745348975,
+    "recall": 0.9677523650753631,
+    "f1-score": 0.9694965554602712,
+    "support": 443.0
+  },
+  "weighted avg": {
+    "precision": 0.9715815925843599,
+    "recall": 0.9706546275395034,
+    "f1-score": 0.9704881548653239,
+    "support": 443.0
+  }
+}
